@@ -1,17 +1,21 @@
-# BAB 7 - Percabangan dan Perulangan di Go
+﻿# BAB 7 - Control Flow (If, Switch, Loop)
 
 ## Tujuan
-Mempelajari kontrol alur program menggunakan percabangan dan perulangan.
+Mempelajari pengaturan alur program di Go menggunakan percabangan dan perulangan.
 
 ## Materi
-- **If / Else If / Else** untuk pengambilan keputusan berdasarkan kondisi.
-- **Switch** untuk percabangan dengan banyak kasus.
-- **For loop** dengan inisialisasi, kondisi, dan increment.
-- **For tanpa kondisi** (loop dengan `break`).
-- **For range** untuk iterasi slice (mengambil index dan value).
+- **If / else if / else** untuk pengambilan keputusan.
+- **If dengan kondisi logika** (`&&`, `||`).
+- **Short statement if** (deklarasi variabel di dalam if).
+- **Switch dasar** dan switch dengan banyak nilai dalam satu case.
+- **Switch tanpa ekspresi** untuk kondisi bertingkat.
+- **For loop dasar** (gaya klasik).
+- **For seperti while**.
+- **Break dan continue** dalam perulangan.
+- **For range** pada slice dan map.
 
 ## File
-- `main.go` - Contoh penggunaan `if-else`, `switch`, dan berbagai bentuk `for`.
+- `main.go` - Contoh percabangan dan berbagai pola perulangan di Go.
 
 ## Cara Menjalankan
 ```bash
@@ -19,6 +23,6 @@ go run main.go
 ```
 
 ## Hasil Pembelajaran
-- Memilih struktur percabangan yang sesuai (`if` vs `switch`).
-- Menggunakan beberapa bentuk perulangan `for` di Go.
-- Memahami iterasi slice dengan `range`.
+- Memilih struktur kontrol alur yang sesuai dengan kebutuhan.
+- Menggunakan `break` dan `continue` untuk mengontrol loop.
+- Mengiterasi slice dan map menggunakan `range`.
