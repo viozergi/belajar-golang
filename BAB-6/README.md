@@ -1,14 +1,19 @@
-# BAB 6 - Operator di Go
+﻿# BAB 6 - Operator di Go
 
 ## Tujuan
-Mempelajari penggunaan operator dasar di Go.
+Mempelajari penggunaan operator di Go untuk perhitungan, perbandingan, logika, dan pembaruan nilai.
 
 ## Materi
-- **Operator aritmatika**: penjumlahan (`+`), pengurangan (`-`), perkalian (`*`), pembagian (`/`), dan sisa bagi/modulus (`%`).
-- **Operator perbandingan**: contoh perbandingan nilai menggunakan `<` dan `==`.
+- **Operator aritmatika**: `+`, `-`, `*`, `/`, `%`.
+- **Pembagian desimal** dengan konversi tipe numerik.
+- **Operator perbandingan**: `==`, `!=`, `<`, `<=`, `>`, `>=`.
+- **Operator logika**: `&&`, `||`, `!`.
+- **Operator assignment**: `+=`, `-=`, `*=`, `/=`, `%=`.
+- **Increment/decrement**: `++` dan `--`.
+- Contoh kasus sederhana perhitungan belanja.
 
 ## File
-- `main.go` - Contoh operasi aritmatika dan perbandingan pada dua variabel.
+- `main.go` - Contoh kombinasi operator aritmatika, perbandingan, logika, assignment, dan kasus sederhana.
 
 ## Cara Menjalankan
 ```bash
@@ -16,5 +21,6 @@ go run main.go
 ```
 
 ## Hasil Pembelajaran
-- Menggunakan operator aritmatika untuk mengolah nilai numerik.
-- Memahami hasil operator perbandingan yang menghasilkan nilai boolean.
+- Menggunakan operator Go dalam skenario perhitungan nyata.
+- Memahami hasil boolean dari operator perbandingan dan logika.
+- Memperbarui nilai variabel secara efisien dengan assignment operator.
