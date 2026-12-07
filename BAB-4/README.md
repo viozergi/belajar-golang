@@ -1,18 +1,19 @@
-# BAB 4 - Variabel di Go
+﻿# BAB 4 - Variabel di Go
 
 ## Tujuan
-Mempelajari cara deklarasi, perubahan nilai, dan penggunaan variabel di Go.
+Mempelajari cara deklarasi, pembaruan, dan penggunaan variabel di Go secara lebih lengkap.
 
 ## Materi
-- Deklarasi variabel dengan keyword `var` dan tipe eksplisit.
-- **Type inference** (Go menebak tipe data dari nilai).
+- Deklarasi variabel dengan `var` dan tipe eksplisit.
+- **Type inference** saat Go menentukan tipe otomatis.
 - **Short declaration** menggunakan `:=`.
-- Mengubah nilai variabel (reassignment).
-- **Multiple declaration** untuk beberapa variabel sekaligus.
-- Operasi aritmatika dasar dengan variabel (`+`, `-`, `*`, `/`).
+- **Reassignment** untuk mengubah nilai variabel.
+- **Grouped declaration** dengan blok `var (...)`.
+- **Multiple declaration** dan pertukaran nilai (swap).
+- Penggunaan variabel dalam operasi aritmatika dan perhitungan nilai.
 
 ## File
-- `main.go` - Contoh berbagai cara deklarasi variabel dan operasi aritmatika.
+- `main.go` - Contoh deklarasi variabel, update nilai, swap, dan operasi aritmatika.
 
 ## Cara Menjalankan
 ```bash
@@ -20,6 +21,6 @@ go run main.go
 ```
 
 ## Hasil Pembelajaran
-- Memahami perbedaan `var` dan `:=`.
-- Menggunakan type inference dengan tepat.
-- Mengelola dan mengolah nilai variabel dalam operasi sederhana.
+- Memahami berbagai bentuk deklarasi variabel di Go.
+- Mengubah dan mengolah nilai variabel dengan benar.
+- Menggunakan variabel untuk perhitungan sederhana.
